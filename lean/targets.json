@@ -9,5 +9,35 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-180245-7D6A-SixPilesOfTwoCardsNeedTwentyThreeMoves",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e6c772ff9edd36e21ce780d14fa797e975af1b9d7f51e7cc8ede884148d61876",
+      "source": {
+        "revision": "6ef86be13a4d48fef6e9bb27483b6b5f30bd21ff",
+        "path": "README.md",
+        "sha256": "5842ba36d5db5c2018924f815f5fab0dbeec68303d84918f3a599e70a78bd2c8",
+        "authors": [
+          "Graham Brightwell",
+          "Michael Littman",
+          "Peter Winkler"
+        ],
+        "locator": "Page 1, Section 1, third paragraph, six piles need twenty-three moves",
+        "prior_credit": "The OEIS entry A013927, reference 5 of the edition, attributes its initial terms to Graham Brightwell, Michael Littman and Peter Winkler, unpublished. The edition cites the computer search to the problem page of Douglas B. West (2008) and to Hiro Ito, Junichi Teruyama and Yuichi Yoshida (2012), and lists the value among those of the OEIS in Section 5."
+      },
+      "reading": {
+        "en": {
+          "statement": "Reversing the order of the six piles $\\{1,1\\},\\dots,\\{6,6\\}$ needs exactly $23$ moves: $a(6)=23$, one more than $\\lceil 6\\cdot11/3\\rceil=22$.",
+          "title": "Six piles of two cards need twenty-three moves to reverse",
+          "value": "From two piles on, six piles are the only known case where Winkler's bound is not attained, so this value is the one exception the conjecture of Ito, Teruyama and Yoshida allows."
+        },
+        "zh": {
+          "statement": "反转六堆 $\\{1,1\\},\\dots,\\{6,6\\}$ 的顺序恰需 $23$ 步：$a(6)=23$，比 $\\lceil 6\\cdot11/3\\rceil=22$ 多一步。",
+          "title": "反转六堆每堆两张牌需要二十三步",
+          "value": "在两堆及以上的情形中，六堆是已知唯一使 Winkler 下界不可达的情形，因此这一值正是 Ito、Teruyama 与 Yoshida 猜想所允许的唯一例外。"
+        }
+      }
+    }
+  }
 }
