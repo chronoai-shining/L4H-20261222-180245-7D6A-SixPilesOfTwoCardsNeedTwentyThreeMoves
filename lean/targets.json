@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e6c772ff9edd36e21ce780d14fa797e975af1b9d7f51e7cc8ede884148d61876",
-      "source": {
-        "revision": "6ef86be13a4d48fef6e9bb27483b6b5f30bd21ff",
-        "path": "README.md",
-        "sha256": "5842ba36d5db5c2018924f815f5fab0dbeec68303d84918f3a599e70a78bd2c8",
-        "authors": [
-          "Graham Brightwell",
-          "Michael Littman",
-          "Peter Winkler"
-        ],
-        "locator": "Page 1, Section 1, third paragraph, six piles need twenty-three moves",
-        "prior_credit": "The OEIS entry A013927, reference 5 of the edition, attributes its initial terms to Graham Brightwell, Michael Littman and Peter Winkler, unpublished. The edition cites the computer search to the problem page of Douglas B. West (2008) and to Hiro Ito, Junichi Teruyama and Yuichi Yoshida (2012), and lists the value among those of the OEIS in Section 5."
-      },
       "reading": {
         "en": {
           "statement": "Reversing the order of the six piles $\\{1,1\\},\\dots,\\{6,6\\}$ needs exactly $23$ moves: $a(6)=23$, one more than $\\lceil 6\\cdot11/3\\rceil=22$.",
@@ -37,7 +23,45 @@
           "title": "反转六堆每堆两张牌需要二十三步",
           "value": "在两堆及以上的情形中，六堆是已知唯一使 Winkler 下界不可达的情形，因此这一值正是 Ito、Teruyama 与 Yoshida 猜想所允许的唯一例外。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Only six piles. The equality also rules out every run of twenty-two moves or fewer.",
+        "correspondence": {
+          "conclusion": "The least number of moves that reverse six piles of two cards is twenty-three.",
+          "correspondence": "Needing twenty-three moves means that some run has twenty-three moves and none has fewer, which is exactly that twenty-three is the least element of the set of lengths of reversing runs. Card names follow the starting piles, as in the first paragraph of Section 1.",
+          "definitions": "pileReversalMoves n is the infimum of the set of k with pileSolvable n k, where pileSolvable n k says that some run of exactly k moves leads from pileStart n to pileGoal n.",
+          "hypotheses": "No hypotheses; the number of piles is six.",
+          "reviewer": "site-review-cXJ91WA5SMNJD2s6y3GTPFrG-7ygpvuihaov09dWs_M",
+          "scope": "Six piles.",
+          "source_statement": "Page 1, Section 1, third paragraph, six piles need twenty-three moves: for n = 6 a computer search shows that 23 moves are needed"
+        },
+        "dependencies": "Mathlib with file-scope definitions of the positions of the card puzzle as maps from the piles to multisets of cards, the starting and reversed positions, one exchange between adjacent piles, runs and solvability with a given number of moves, the least number of moves, Winkler's bound as a natural number quotient and the renaming of every card to its mirror card.",
+        "domains": "pileReversalMoves 6 is the infimum of a set of natural numbers.",
+        "evidence": {
+          "audit_sha256": "d3817470f3101d3b814d207fba2000096abcd493de9e71870760bc85c1f9ec5c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "51adf0a62fb4e34fe9365a2dea3a73e68ec20d14c03e1a0bccec336572b04f6e"
+        },
+        "nonvacuity": "The set of lengths of reversing runs for six piles is nonempty, as the search finds a run of twenty-three moves, so the infimum is its least element and the equality is a claim about actual runs.",
+        "preparer": "site-publication-6ef86be13a4d48fef6e9bb27483b6b5f30bd21ff",
+        "reviewer": "site-review-cXJ91WA5SMNJD2s6y3GTPFrG-7ygpvuihaov09dWs_M",
+        "source_sha256": "5842ba36d5db5c2018924f815f5fab0dbeec68303d84918f3a599e70a78bd2c8",
+        "target_digest": "e6c772ff9edd36e21ce780d14fa797e975af1b9d7f51e7cc8ede884148d61876"
+      },
+      "source": {
+        "authors": [
+          "Graham Brightwell",
+          "Michael Littman",
+          "Peter Winkler"
+        ],
+        "locator": "Page 1, Section 1, third paragraph, six piles need twenty-three moves",
+        "path": "README.md",
+        "prior_credit": "The OEIS entry A013927, reference 5 of the edition, attributes its initial terms to Graham Brightwell, Michael Littman and Peter Winkler, unpublished. The edition cites the computer search to the problem page of Douglas B. West (2008) and to Hiro Ito, Junichi Teruyama and Yuichi Yoshida (2012), and lists the value among those of the OEIS in Section 5.",
+        "revision": "6ef86be13a4d48fef6e9bb27483b6b5f30bd21ff",
+        "sha256": "5842ba36d5db5c2018924f815f5fab0dbeec68303d84918f3a599e70a78bd2c8"
+      },
+      "state": "ready",
+      "target_digest": "e6c772ff9edd36e21ce780d14fa797e975af1b9d7f51e7cc8ede884148d61876"
     }
   }
 }

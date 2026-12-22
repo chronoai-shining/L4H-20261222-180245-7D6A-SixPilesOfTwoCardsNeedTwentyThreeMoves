@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "for n = 6 a computer search shows that 23 moves are needed",
+      "id": "source-claim",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  pileReversalMoves 6 = 23",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-6ef86be13a4d48fef6e9bb27483b6b5f30bd21ff",
+  "reading": {
+    "en": {
+      "contribution": "Lean statement that the least number of moves for six piles equals twenty-three, with the least number defined as an infimum over the lengths of reversing runs.",
+      "credit": "The OEIS entry A013927, reference 5 of the edition, attributes its initial terms to Graham Brightwell, Michael Littman and Peter Winkler, unpublished. The edition cites the computer search to the problem page of Douglas B. West (2008) and to Hiro Ito, Junichi Teruyama and Yuichi Yoshida (2012), and lists the value among those of the OEIS in Section 5.",
+      "motivation": "From two piles on, six piles are the only known case where Winkler's bound is not attained, so this value is the one exception the conjecture of Ito, Teruyama and Yoshida allows.",
+      "statement": "Reversing the order of the six piles $\\{1,1\\},\\dots,\\{6,6\\}$ needs exactly $23$ moves: $a(6)=23$, one more than $\\lceil 6\\cdot11/3\\rceil=22$.",
+      "title": "Six piles of two cards need twenty-three moves to reverse"
+    },
+    "zh": {
+      "contribution": "Lean 命题断言六堆所需的最少步数等于二十三，最少步数定义为所有反转操作序列长度的下确界。",
+      "credit": "本版参考文献 5，即 OEIS 条目 A013927，将其最初各项归于 Graham Brightwell、Michael Littman 与 Peter Winkler（未发表）。本版将这一计算机搜索引自 Douglas B. West 的问题页面（2008 年）以及 Hiro Ito、Junichi Teruyama 与 Yuichi Yoshida（2012 年），并在第 5 节将该值列为 OEIS 已知值。",
+      "motivation": "在两堆及以上的情形中，六堆是已知唯一使 Winkler 下界不可达的情形，因此这一值正是 Ito、Teruyama 与 Yoshida 猜想所允许的唯一例外。",
+      "statement": "反转六堆 $\\{1,1\\},\\dots,\\{6,6\\}$ 的顺序恰需 $23$ 步：$a(6)=23$，比 $\\lceil 6\\cdot11/3\\rceil=22$ 多一步。",
+      "title": "反转六堆每堆两张牌需要二十三步"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-180245-7D6A-SixPilesOfTwoCardsNeedTwentyThreeMoves",
+  "review_scope": {
+    "boundary_cases": "Only six piles. The equality also rules out every run of twenty-two moves or fewer.",
+    "correspondence": {
+      "conclusion": "The least number of moves that reverse six piles of two cards is twenty-three.",
+      "correspondence": "Needing twenty-three moves means that some run has twenty-three moves and none has fewer, which is exactly that twenty-three is the least element of the set of lengths of reversing runs. Card names follow the starting piles, as in the first paragraph of Section 1.",
+      "definitions": "pileReversalMoves n is the infimum of the set of k with pileSolvable n k, where pileSolvable n k says that some run of exactly k moves leads from pileStart n to pileGoal n.",
+      "hypotheses": "No hypotheses; the number of piles is six.",
+      "reviewer": "site-review-cXJ91WA5SMNJD2s6y3GTPFrG-7ygpvuihaov09dWs_M",
+      "scope": "Six piles.",
+      "source_statement": "Page 1, Section 1, third paragraph, six piles need twenty-three moves: for n = 6 a computer search shows that 23 moves are needed"
+    },
+    "dependencies": "Mathlib with file-scope definitions of the positions of the card puzzle as maps from the piles to multisets of cards, the starting and reversed positions, one exchange between adjacent piles, runs and solvability with a given number of moves, the least number of moves, Winkler's bound as a natural number quotient and the renaming of every card to its mirror card.",
+    "domains": "pileReversalMoves 6 is the infimum of a set of natural numbers.",
+    "nonvacuity": "The set of lengths of reversing runs for six piles is nonempty, as the search finds a run of twenty-three moves, so the infimum is its least element and the equality is a claim about actual runs.",
+    "preparer": "site-publication-6ef86be13a4d48fef6e9bb27483b6b5f30bd21ff",
+    "reviewer": "site-review-cXJ91WA5SMNJD2s6y3GTPFrG-7ygpvuihaov09dWs_M",
+    "source_sha256": "5842ba36d5db5c2018924f815f5fab0dbeec68303d84918f3a599e70a78bd2c8",
+    "target_digest": "e6c772ff9edd36e21ce780d14fa797e975af1b9d7f51e7cc8ede884148d61876"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Graham Brightwell",
+      "Michael Littman",
+      "Peter Winkler"
+    ],
+    "locator": "Page 1, Section 1, third paragraph, six piles need twenty-three moves",
+    "path": "README.md",
+    "prior_credit": "The OEIS entry A013927, reference 5 of the edition, attributes its initial terms to Graham Brightwell, Michael Littman and Peter Winkler, unpublished. The edition cites the computer search to the problem page of Douglas B. West (2008) and to Hiro Ito, Junichi Teruyama and Yuichi Yoshida (2012), and lists the value among those of the OEIS in Section 5.",
+    "revision": "6ef86be13a4d48fef6e9bb27483b6b5f30bd21ff",
+    "sha256": "5842ba36d5db5c2018924f815f5fab0dbeec68303d84918f3a599e70a78bd2c8"
+  },
+  "source_digest": "5842ba36d5db5c2018924f815f5fab0dbeec68303d84918f3a599e70a78bd2c8",
+  "sources": {
+    "README.md": {
+      "sha256": "5842ba36d5db5c2018924f815f5fab0dbeec68303d84918f3a599e70a78bd2c8"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\n/-- A position of the card puzzle with `n` piles: pile `i` holds a multiset of cards, and each\ncard is named by the pile where it starts. -/\nabbrev PilePosition (n : ℕ) := Fin n → Multiset (Fin n)\n\n/-- The starting position: pile `i` holds two copies of card `i`. -/\ndef pileStart (n : ℕ) : PilePosition n := fun i => {i, i}\n\n/-- The target position with the order of the piles reversed: pile `i` holds two copies of\ncard `Fin.rev i`, the card that starts in the mirror pile. -/\ndef pileGoal (n : ℕ) : PilePosition n := fun i => {Fin.rev i, Fin.rev i}\n\n/-- One move transposes a card `x` of pile `i` with a different card `y` of the adjacent\npile `j`, the pile just right of `i`. -/\ndef pileMove (n : ℕ) (p q : PilePosition n) : Prop :=\n  ∃ i j : Fin n, j.val = i.val + 1 ∧ ∃ x ∈ p i, ∃ y ∈ p j, x ≠ y ∧\n    q = Function.update (Function.update p i (y ::ₘ (p i).erase x)) j (x ::ₘ (p j).erase y)\n\n/-- `pileRun n k p`: the positions `p 0, p 1, ..., p k` start at the starting position, finish\nat the reversed position, and consecutive positions differ by one move. -/\ndef pileRun (n k : ℕ) (p : ℕ → PilePosition n) : Prop :=\n  p 0 = pileStart n ∧ p k = pileGoal n ∧ ∀ t < k, pileMove n (p t) (p (t + 1))\n\n/-- `pileSolvable n k`: some sequence of exactly `k` moves reverses the order of the piles. -/\ndef pileSolvable (n k : ℕ) : Prop :=\n  ∃ p : ℕ → PilePosition n, pileRun n k p\n\n/-- The least number of moves that reverse the order of the `n` piles (OEIS A013927). -/\nnoncomputable def pileReversalMoves (n : ℕ) : ℕ :=\n  sInf {k : ℕ | pileSolvable n k}\n\n/-- Six piles need twenty-three moves, one more than Winkler's bound. -/\ndef wishpool_target_prop : Prop :=\n  pileReversalMoves 6 = 23\n",
+    "state": "preparing",
+    "target_digest": "e6c772ff9edd36e21ce780d14fa797e975af1b9d7f51e7cc8ede884148d61876"
+  },
+  "target_id": "proposition"
+}

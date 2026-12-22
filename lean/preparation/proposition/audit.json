@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The exact target is a finite computation claim. The local breadth-first run reaches the goal first at depth 23 after 202410 states.",
+      "clause": "source-claim",
+      "conclusion": "The paper reports the six-pile computer-search value 23 and compares it with the lower bound 22. The cited West page independently says that the bound is not achievable and search finds 23.",
+      "definitions": "The paper reports the six-pile computer-search value 23 and compares it with the lower bound 22. The cited West page independently says that the bound is not achievable and search finds 23.",
+      "dependencies": "The frozen target elaborated independently with the pinned Lean environment and no task-specific axioms.",
+      "hypotheses": "The paper reports the six-pile computer-search value 23 and compares it with the lower bound 22. The cited West page independently says that the bound is not achievable and search finds 23.",
+      "nonvacuity": "The exact target is a finite computation claim. The local breadth-first run reaches the goal first at depth 23 after 202410 states.",
+      "quantifiers": "The paper reports the six-pile computer-search value 23 and compares it with the lower bound 22. The cited West page independently says that the bound is not achievable and search finds 23.",
+      "scope_and_credit": "West, Sorting pairs in bins, https://dwest.web.illinois.edu/regs/sortpair.html; Strehler page 1.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "51adf0a62fb4e34fe9365a2dea3a73e68ec20d14c03e1a0bccec336572b04f6e",
+  "repository": "lean4human/L4H-20261222-180245-7D6A-SixPilesOfTwoCardsNeedTwentyThreeMoves",
+  "reviewer_operation": "site-review-cXJ91WA5SMNJD2s6y3GTPFrG-7ygpvuihaov09dWs_M",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The paper reports the six-pile computer-search value 23 and compares it with the lower bound 22. The cited West page independently says that the bound is not achievable and search finds 23. The exact target is a finite computation claim. The local breadth-first run reaches the goal first at depth 23 after 202410 states.",
+  "source_digest": "5842ba36d5db5c2018924f815f5fab0dbeec68303d84918f3a599e70a78bd2c8",
+  "target_id": "proposition"
+}
